@@ -287,3 +287,12 @@ plt.plot(depths, accuracies)
 plt.xlabel('Depth')
 plt.ylabel('Accuracy')
 plt.show
+
+print(depths)
+print(widths)
+print(accuracies)
+
+with open("nums.txt", "w") as f:
+   f.write(depths)
+   f.write(widths)
+   f.write(accuracies)
